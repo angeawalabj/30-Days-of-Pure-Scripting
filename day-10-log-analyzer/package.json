@@ -1,0 +1,14 @@
+
+
+{
+  "name": "day-10-log-analyzer",
+  "version": "1.0.0",
+  "description": "Stream-based Log Analyzer with Pattern Matching — Day 10 of 30 Days Scripting",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "jest"
+  },
+  "keywords": ["log", "analyzer", "stream", "parsing", "apache", "nginx", "monitoring"],
+  "license": "MIT"
+}
