@@ -1,0 +1,11 @@
+{
+  "name": "day-21-search-engine",
+  "version": "1.0.0",
+  "description": "Internal Search Engine with Inverted Index and TF-IDF — Day 21 of 30 Days Scripting",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js demo"
+  },
+  "keywords": ["search", "inverted-index", "tf-idf", "indexing", "full-text"],
+  "license": "MIT"
+}
