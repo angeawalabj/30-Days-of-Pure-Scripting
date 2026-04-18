@@ -1,0 +1,11 @@
+{
+  "name": "day-22-build-system",
+  "version": "1.0.0",
+  "description": "Mini Build System with Dependency Graph and Task Runner — Day 22 of 30 Days Scripting",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js demo"
+  },
+  "keywords": ["build", "task-runner", "dependency-graph", "automation", "gulp", "grunt"],
+  "license": "MIT"
+}
