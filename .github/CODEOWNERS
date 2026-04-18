@@ -1,0 +1,10 @@
+
+# Code owners for this repository
+# These owners will be requested for review when PRs are opened
+
+# Global owners
+* @your-username
+
+# Specific directories
+/day-*/ @your-username
+/.github/ @your-username
