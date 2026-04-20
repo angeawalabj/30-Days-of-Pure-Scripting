@@ -1,0 +1,12 @@
+{
+  "name": "day-23-data-validator",
+  "version": "1.0.0",
+  "description": "Data Validator with JSON Schema and Custom Rules — Day 23 of 30 Days Scripting",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js demo",
+    "test": "jest"
+  },
+  "keywords": ["validation", "schema", "json-schema", "rules", "validator", "data"],
+  "license": "MIT"
+}
