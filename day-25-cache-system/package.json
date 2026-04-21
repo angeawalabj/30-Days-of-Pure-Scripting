@@ -1,0 +1,11 @@
+{
+  "name": "day-25-cache-system",
+  "version": "1.0.0",
+  "description": "Cache System with LRU, TTL, and Persistence — Day 25 of 30 Days Scripting",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js demo"
+  },
+  "keywords": ["cache", "lru", "ttl", "memoization", "persistence"],
+  "license": "MIT"
+}
