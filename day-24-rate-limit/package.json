@@ -1,0 +1,11 @@
+{
+  "name": "day-24-rate-limiter",
+  "version": "1.0.0",
+  "description": "Rate Limiter with Token Bucket and Sliding Window — Day 24 of 30 Days Scripting",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js demo"
+  },
+  "keywords": ["rate-limiter", "token-bucket", "sliding-window", "throttle", "api"],
+  "license": "MIT"
+}
