@@ -1,0 +1,11 @@
+{
+  "name": "day-28-config-manager",
+  "version": "1.0.0",
+  "description": "Config Manager with ENV, JSON, and Validation — Day 28 of 30 Days Scripting",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js demo"
+  },
+  "keywords": ["config", "configuration", "env", "dotenv", "validation", "schema"],
+  "license": "MIT"
+}
