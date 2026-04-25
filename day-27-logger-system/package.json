@@ -1,0 +1,11 @@
+{
+  "name": "day-27-logger-system",
+  "version": "1.0.0",
+  "description": "Logger System with Levels, Rotation, and Transports — Day 27 of 30 Days Scripting",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js demo"
+  },
+  "keywords": ["logger", "logging", "rotation", "transports", "winston", "bunyan"],
+  "license": "MIT"
+}
