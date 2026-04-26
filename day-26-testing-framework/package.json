@@ -1,0 +1,12 @@
+{
+  "name": "day-26-testing-framework",
+  "version": "1.0.0",
+  "description": "Testing Framework with Assertions and Reporters — Day 26 of 30 Days Scripting",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js demo",
+    "test": "node index.test.js"
+  },
+  "keywords": ["testing", "framework", "assertions", "matchers", "jest", "mocha"],
+  "license": "MIT"
+}
