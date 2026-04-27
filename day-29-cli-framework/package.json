@@ -1,0 +1,14 @@
+{
+  "name": "day-29-cli-framework",
+  "version": "1.0.0",
+  "description": "CLI Framework with Args Parser, Commands, and Help — Day 29 of 30 Days Scripting",
+  "main": "index.js",
+  "bin": {
+    "mycli": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["cli", "framework", "commander", "yargs", "args-parser", "terminal"],
+  "license": "MIT"
+}
