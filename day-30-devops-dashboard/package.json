@@ -1,0 +1,21 @@
+{
+  "name": "day-30-devops-dashboard",
+  "version": "1.0.0",
+  "description": "DevOps Dashboard - Final Integration Project integrating all 29 previous projects",
+  "main": "index.js",
+  "bin": {
+    "devops": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js demo",
+    "test": "jest"
+  },
+  "keywords": [
+    "devops",
+    "dashboard",
+    "integration",
+    "final-project",
+    "30-days-scripting"
+  ],
+  "license": "MIT"
+}
