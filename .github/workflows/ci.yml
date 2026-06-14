@@ -30,7 +30,7 @@ jobs:
       run: npm test
     
     - name: Upload coverage
-      uses: codecov/codecov-action@v3
+      uses: codecov/codecov-action@v7
       if: matrix.os == 'ubuntu-latest' && matrix.node-version == '18.x'
 
   lint:
